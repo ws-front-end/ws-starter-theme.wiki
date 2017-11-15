@@ -1,4 +1,4 @@
-**WS Starter Theme kasutab Gulp'i** ([link](https://gulpjs.com/)) – _a toolkit for automating painful or time-consuming tasks_.
+WS Starter Theme kasutab Gulp'i ([link](https://gulpjs.com/)) – _a toolkit for automating painful or time-consuming tasks_.
 
 Gulp kompileerib SASSi üheks CSS-failiks, pakib (_minify_'b) CSSi ja JSi kokku, paneb sinu eest CSSi reeglitele brauserite _prefix_'id ette (kus vaja), refresh'ib muudatuste korral automaatselt veebilehte, liidab erinevatest SASSi failidest _media query_'id üheks, pakib pilte väiksemaks jne.
 
