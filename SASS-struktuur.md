@@ -1,3 +1,5 @@
+Allolev struktuur on üpris subjektiivne – ilmselt on mõistlik jätta vabadus vabalt muuta/tõlgendada. Peaasi, et oleks mingigi loogika, millest teistel (ja ka endal) oleks võimalik aru saada.
+
 - _base_ – üldised CSS-reeglid, mis peaksid laienema kõigile vastavatele elementidele (näiteks _ul_, _table_, _h2_ jms);
 - _components_ – konkreetsed, eraldiseisvad, taaskasutatavad tükid (või moodulid või komponendid). Nii klasside kui ka failide nimetamisel on soovitatav järgida **BEM-metoodikat** ([rohkem infot](https://en.bem.info/methodology/)), aga sundida ei saa;
 - _layout_ – raamistik, milles eelmises punktis mainitud komponendid istuvad. Näiteks: kontaktlehe üldine paigutus on _layout_, aga kontaktivorm on juba komponent;
