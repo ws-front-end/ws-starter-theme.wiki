@@ -1,0 +1,1 @@
+Tuleb siis kui joosepil on aega kirjutada / tiimiga välja mõtleme, kudias võiks üldse kirjutada.
