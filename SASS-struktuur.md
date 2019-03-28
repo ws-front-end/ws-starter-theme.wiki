@@ -1,17 +1,11 @@
-Allolev struktuur on üpris subjektiivne – ilmselt on mõistlik jätta vabadus vabalt muuta/tõlgendada. Peaasi, et oleks mingigi loogika, millest teistel (ja ka endal) oleks võimalik aru saada.
+**SASS struktuur**
 
-- _base_ – üldised CSS-reeglid, mis peaksid laienema kõigile vastavatele elementidele (näiteks _ul_, _table_, _h2_ jms);
-- _components_ – konkreetsed, eraldiseisvad, taaskasutatavad tükid (või moodulid või komponendid). Nii klasside kui ka failide nimetamisel on soovitatav järgida **BEM-metoodikat** ([rohkem infot](https://en.bem.info/methodology/)), aga sundida ei saa;
-- _layout_ – raamistik, milles eelmises punktis mainitud komponendid istuvad. Näiteks: kontaktlehe üldine paigutus on _layout_, aga kontaktivorm on juba komponent;
+Allolev struktuur on loodud selliselt, et kõik teaksid kus midagi asub ja kõikidel projektidel oleks see samasugune. 
 
-(Kõige lihtsamas variandis võib eelmised kaks kausta asendada nt ühe _custom_ kaustaga ja seal toimetada nii, nagu tarvis.)
-- _vendor_ – _third party_ (nt mingi _plugin_'iga kaasa tulnud) stiililehed.
-
-Üksikud failid:
-
-- _animations.scss_ – animatsioonid;
-- _mixins.scss_ – imporditavad CSSi blokid (kasutamiseks: _@include mixin-name_);
-- _normalize.scss_ – CSSi _reset_, põhineb sellel: [link](https://necolas.github.io/normalize.css/);
-- _utilities.scss_ – üldkasutatavad klassid/reeglid, mis tegelevad ainult väga konkreetsete stiiliküsimustega (nt _grid_ ja igasugused _"align-middle"_-laadsed asjad);
-- _variables.scss_ – projektis läbivalt kasutatud muutujad (näiteks _breakpoint_'id, värvid, fondid);
-- _main.scss_ – koondab/impordib kõik teised SASSi failid kokku. Töö käigus (failide lisandudes) tuleb seda jooksvalt täiendada. Gulp genereerib selle põhjal _dist_ kausta main.css ja main.min.css failid.
+* `/abstracts` - Kõik muutujad mida saab kutsuda korduvalt välja ning lihtsasti vajadusel muuta (nt breakpoint'id, värvid, animatsioonid)
+* `/base` - Stiil mida kasutatakse kõikidel lehtedel, fondid, kõikidel lehtedel kasutatavad tekstid ja reset (reseti võimalusel mitte muuta)
+* `/components` - Konkreetsed, eraldiseisvad, taaskasutatavad tükid (nt buttonid)
+* `/layout` - Raamistik, milles eelmises punktis mainitud komponendid istuvad. (nt kontakti vorm)
+* `/pages` - Kui lehed erinevad teistest muudatused teha siia (nt sisulehe taustavärv erinev avalehe taustavärvist)
+* `/vendors` - Kõik lehe lisad (nt. fancybox)
+* `main.scss` - koondab/impordib kõik teised SASSi failid kokku. Töö käigus (failide lisandudes) tuleb seda jooksvalt täiendada. Gulp genereerib selle põhjal _dist_ kausta main.css ja main.min.css failid.
