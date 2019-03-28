@@ -11,4 +11,4 @@ Gulp'i poolt genereeritud failid (need, mis reaalselt veebilehele lähevad) kaus
 
 **SVG:** _assets/src/img/svg_. Gulp pakib väiksemaks ja salvestab _dist_ kausta.
 
-**Fontidega** Gulp hetkel midagi ei tee, nii et need võib panna otse _dist_ kausta (_assets/dist/fonts_).
+**Fontidega** Fondid tuleb sisse kutsuda fonts.scss failist (_src/sass/base/_fonts.scss).
