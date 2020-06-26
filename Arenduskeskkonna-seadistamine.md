@@ -1,6 +1,8 @@
 **Lokaalse arenduskeskkona seadistamine**. Detailidesse laskumata:
 
-1. lokaalne server – kõige lihtsam / soovituslik variant on Laragon ([link](https://laragon.org/));
-2. soovitatavalt ka Git, et faile lokaalse- ja dev-serveri vahel sünkroniseerida ja koostööd lihtsustada.
+1. Lokaalne server – on Laragon ([link](https://laragon.org/));
+2. Kasutusel on Git, et faile lokaalse- ja dev-serveri vahel sünkroniseerida ja koostööd lihtsustada.
 Meie dev-serveris _repository_'de (salvede) loomiseks: [Gitman](http://git.websystems.ee/gitman) ([juhis](http://git.websystems.ee/gitman/gitman.pdf)).
-3. Endale meelejärgne IDE, millel peab olema installeeritud [Prettier](https://prettier.io/docs/en/editors.html) ja [ESLint](https://eslint.org/docs/user-guide/integrations)
+3. Lokaalse Giti seadistuse juhend [Discord](https://discordapp.com/channels/603187809599356947/603187809599356950/702464282524123166)
+4. Lokaalse ssh võtme automaatse parooli seadistamise juhend [Stackoverflow](https://stackoverflow.com/questions/18683092/how-to-run-ssh-add-on-windows/#answer-40720527)
+3. Endale meelejärgne IDE, millel peab olema installeeritud [Prettier](https://prettier.io/docs/en/editors.html) ja [ESLint](https://eslint.org/docs/user-guide/integrations) ja [stylelint](https://stylelint.io/).
