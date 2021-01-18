@@ -1,6 +1,6 @@
 **Lokaalse arenduskeskkona seadistamine**. Detailidesse laskumata:
 
-1. Lokaalne server – on Laragon ([link](https://laragon.org/));
+1. Lokaalne server – soovitatav Laragon ([link](https://laragon.org/)); aga võib kasutada ka muud endale sobivat lahendust.
 2. Kasutusel on Git, et faile lokaalse- ja dev-serveri vahel sünkroniseerida ja koostööd lihtsustada.
 Meie dev-serveris _repository_'de (salvede) loomiseks: [Gitman](http://git.websystems.ee/gitman) ([juhis](http://git.websystems.ee/gitman/gitman.pdf)).
 3. Lokaalse Giti seadistuse juhend [Discord](https://discordapp.com/channels/603187809599356947/603187809599356950/702464282524123166)
